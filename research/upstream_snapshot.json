@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Aspire is the tool for code-first, extensible, observable dev and deploy.",
+    "nameWithOwner": "microsoft/aspire",
+    "stargazerCount": 5844,
+    "updatedAt": "2026-04-22T19:31:58Z",
+    "url": "https://github.com/microsoft/aspire"
+  },
+  "issues": [
+    {
+      "number": 16383,
+      "title": "Codespaces ResourceBuilder.GetEndpoint(\"https\") always returns localhost instead of the Codespaces domain name.",
+      "url": "https://github.com/microsoft/aspire/issues/16383"
+    },
+    {
+      "number": 16380,
+      "title": "No way to specify custom lifecycle key for persistent container",
+      "url": "https://github.com/microsoft/aspire/issues/16380"
+    },
+    {
+      "number": 16379,
+      "title": "[aw] Detection Runs",
+      "url": "https://github.com/microsoft/aspire/issues/16379"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 16384,
+      "title": "Add reviewing-aspire-architecture agent trained from full repo review  history",
+      "url": "https://github.com/microsoft/aspire/pull/16384"
+    },
+    {
+      "number": 16377,
+      "title": "Harden bundled CLI layout recovery and diagnostics",
+      "url": "https://github.com/microsoft/aspire/pull/16377"
+    },
+    {
+      "number": 16374,
+      "title": "Add --input option to pipeline commands for non-interactive mode",
+      "url": "https://github.com/microsoft/aspire/pull/16374"
+    }
+  ]
+}
